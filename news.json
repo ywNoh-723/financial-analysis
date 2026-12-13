@@ -1,185 +1,175 @@
 {
   "schema": 1,
-  "updated": "2026-12-07 06:49 KST",
-  "period": "2026-11-30 ~ 2026-12-06",
+  "updated": "2026-12-14 06:49 KST",
+  "period": "2026-12-07 ~ 2026-12-13",
   "indicators": [
     {
       "item": "기준금리",
-      "us": "3.75~4.00%",
+      "us": "4.00~4.25%",
       "kr": "3.25%",
-      "asof": "이번 주 변경 없음. 한국 11월 26일 인상 · 미국 10월 28일 동결 유지. 12월 9일 FOMC 0.25%p 인상 확률 97%(Kalshi, 12월 4일 14:00 UTC), 0.5%p 인상 확률 5%(Morningstar 보도)"
+      "asof": "미국 12월 9일 FOMC 0.25%p 인상(만장일치) · 한국 11월 26일 인상 후 유지. 다음 결정은 한은 1월 14일, FOMC 1월 26~27일"
     },
     {
       "item": "소비자물가 (전년비)",
-      "us": "미발표 (10월 PCE 3.8%)",
+      "us": "3.7%",
       "kr": "2.7%",
-      "asof": "한국 11월 2.7%(10월 2.8%, 석 달 연속 둔화, 국가데이터처 12월 2일) · 미국 11월 CPI는 12월 10일 발표 예정, 최신 10월 PCE 전년비 3.8%(BEA)"
+      "asof": "미국 11월 CPI 전년비 3.7%, 전월비 −0.1%(휘발유 −8.6%, BLS 12월 10일) · 한국 11월(국가데이터처 12월 2일)"
     },
     {
       "item": "근원물가",
-      "us": "근원 PCE 3.3%",
+      "us": "근원 CPI 2.9%",
       "kr": "2.9%",
-      "asof": "한국 11월 식료품·에너지 제외 2.9%(+0.1%p), 농산물·석유류 제외 2.8%(국가데이터처 12월 2일) · 미국 10월 근원 PCE(BEA, 11월 25일)"
+      "asof": "미국 11월 근원 CPI 전년비 2.9%, 전월비 0.2%(BLS 12월 10일) · 한국 11월 식료품·에너지 제외(국가데이터처 12월 2일)"
     },
     {
       "item": "실업률",
       "us": "4.0%",
       "kr": "2.0%",
-      "asof": "미국 11월 4.0%(10월 4.1%), 비농업 고용 −6천 명(BLS, 12월 4일) · 한국 10월(국가데이터처). 한국 11월 고용동향은 12월 중순 발표"
+      "asof": "미국 11월(BLS 12월 4일) · 한국 10월(국가데이터처). 한국 11월 고용동향은 12월 16일 발표 예정"
     },
     {
       "item": "원/달러",
       "us": "—",
-      "kr": "약 1,323원",
-      "asof": "12월 4일 서울 종가 1,322.7원(머니투데이). 3일 1,321.3원은 2024년 10월 이후 최저 종가(이투데이). 전주 27일 1,337.9원 대비 약 15원 하락"
+      "kr": "1,327.7원",
+      "asof": "12월 11일 오후 3시 30분 종가(아시아경제), 전일 대비 +6.5원. 전주 4일 1,322.7원 대비 약 5원 상승"
     },
     {
       "item": "미 10년물 국채금리",
-      "us": "약 5.08%",
+      "us": "약 4.88%",
       "kr": "—",
-      "asof": "12월 3일 5.08%(FRED DGS10, 연준 H.15). 전주 27일 4.94% 대비 상승. 4일 값은 미확인이며 고용지표 발표 뒤 하락했다는 보도(AP)"
+      "asof": "12월 11일 종가(Vista Partners·Eurasia Business News 보도, 주간 하락). 12월 3일 5.08%(FRED) 대비 하락. 1차 출처(연준 H.15) 값은 미확인"
     },
     {
       "item": "주간 등락 (코스피·S&P 500)",
-      "us": "S&P 500 −0.01%",
-      "kr": "코스피 +6.63%",
-      "asof": "11월 27일 종가 대비 12월 4일 종가. S&P 500 7,297.07(주간 −0.42pt, AP), 나스닥 +0.2% · 코스피 4,915.68→5,241.55(한국거래소 기준 머니투데이 보도). 코스피는 4일 하루 −5.01%"
+      "us": "S&P 500 −3.2%",
+      "kr": "코스피 약 −3.4%",
+      "asof": "12월 11일 종가 기준. S&P 500 7,066.17(주간 −3.2%), 나스닥 −2.5%, 다우 −3.5%(Eurasia Business News) · 코스피 5,241.55→5,064.32(직접 계산 −3.38%, 종가는 서울신문·머니투데이)"
     }
   ],
   "macro": [
     {
-      "title": "미국 11월 고용 6천 명 감소, 실업률은 4.0%로 하락",
-      "date": "2026-12-04",
-      "source": "StockAnalysis (BLS 고용상황 보고서 정리)",
-      "url": "https://stockanalysis.com/news/us-jobs-report-november-2026/",
+      "title": "연준, 기준금리 0.25%p 인상해 4.00~4.25%로…만장일치",
+      "date": "2026-12-09",
+      "source": "StockTitan (FOMC 성명 정리)",
+      "url": "https://www.stocktitan.net/articles/fed-rate-decision-december-9-2026",
       "tag": "사실",
-      "summary": "시장 예상(약 8만6천 명 증가)과 달리 고용이 줄었고, 9·10월 수치도 합계 7만8천 명 하향 수정됐습니다. 시간당 임금은 전월비 0.2%, 전년비 3.0% 올랐습니다."
+      "summary": "10월 동결 뒤 다시 인상했고 반대표는 없었습니다. 성명에는 이번 조치가 물가의 2% 복귀를 돕는다는 문장이 새로 들어갔고, 지급준비금 이자율은 4.15%로 조정됐습니다."
     },
     {
-      "title": "고용 부진에도 12월 9일 FOMC 0.25%p 인상 전망 유지",
-      "date": "2026-12-04",
-      "source": "American Banker",
-      "url": "https://www.americanbanker.com/news/despite-weak-jobs-report-fed-remains-on-track-for-rate-hike",
-      "tag": "컨센서스",
-      "summary": "고용 지표 발표 뒤에도 다음 주 인상 기대는 거의 바뀌지 않았고, 쿡 연준 이사는 물가 쪽에 더 집중하고 있다는 취지로 말했습니다. 예측시장 Kalshi는 0.25%p 인상 확률을 97%로 반영했습니다."
-    },
-    {
-      "title": "고용 쇼크로 2027년 추가 인상 기대는 다소 후퇴",
-      "date": "2026-12-04",
-      "source": "Morningstar",
-      "url": "https://www.morningstar.com/economy/novembers-weak-jobs-report-seen-slowing-2027-rate-hikes",
-      "tag": "의견",
-      "summary": "트레이더들이 내년 인상 경로 기대를 낮췄고 0.5%p 인상 확률은 7%에서 5%로 내려갔습니다. 도이체방크는 여전히 1월 추가 인상을 예상한다고 밝혔습니다."
-    },
-    {
-      "title": "오픈AI 매출 정체 보도에 AI주 급락, 엔비디아 8% 하락",
-      "date": "2026-12-04",
-      "source": "TIKR (WSJ 보도 인용)",
-      "url": "https://www.tikr.com/blog/nvidia-sinks-8-on-report-openai-revenue-stalled-nearly-20-below-target",
+      "title": "점도표 2027년 말 중간값 4.6%…워시 의장 '추가 조치 필요했다'",
+      "date": "2026-12-09",
+      "source": "FOMCDiff (기자회견 기록)",
+      "url": "https://fomcdiff.com/presser/20261209",
       "tag": "사실",
-      "summary": "WSJ는 오픈AI의 11월 말 연환산 매출이 약 500억 달러로 9월과 비슷하고 자체 4분기 목표를 20%가량 밑돈다고 보도했습니다. 4일 나스닥은 2.4%, S&P 500은 1.5% 내려 이번 주 상승분을 모두 반납했습니다."
+      "summary": "중간값 기준으로 내년에도 한두 차례 추가 인상이 그려졌습니다. 워시 의장은 PCE 품목의 절반 이상이 3% 넘게 오르고 있다고 짚었고, 본인은 점도표 전망치를 내지 않았으며 내년에 점도표 방식이 바뀔 수 있다고 말했습니다."
     },
     {
-      "title": "코스피 주간 6.6% 상승했지만 4일 5% 급락…양 시장 매도 사이드카",
-      "date": "2026-12-04",
+      "title": "미국 11월 CPI 3.7%로 예상 부합, 근원 2.9%",
+      "date": "2026-12-10",
+      "source": "미국 노동통계국(BLS)",
+      "url": "https://www.bls.gov/news.release/cpi.htm",
+      "tag": "사실",
+      "summary": "휘발유 가격 급락으로 전체 물가는 전월비 0.1% 내렸지만 에너지는 전년비로 여전히 13.9% 높습니다. 근원물가는 전월비 0.2% 올랐습니다."
+    },
+    {
+      "title": "1월 추가 인상 확률 76% 웃돌아…CPI 다음 날 뉴욕증시 3% 급락",
+      "date": "2026-12-11",
       "source": "머니투데이",
-      "url": "https://www.mt.co.kr/article/2026120415291220236",
-      "tag": "사실",
-      "summary": "4일 코스피는 장중 5,600선을 넘었다가 5,241.55로 5.01% 내렸고, 삼성전자·SK하이닉스가 6%대 떨어졌습니다. 외국인은 약 9천억 원대 순매도로 돌아섰고 코스닥은 5.92% 하락했습니다."
+      "url": "https://www.mt.co.kr/stock/2026/12/11/2026121116074878068",
+      "tag": "컨센서스",
+      "summary": "물가가 예상과 같았는데도 금리선물 시장은 1월 FOMC 인상 가능성을 높게 반영했습니다. 10일 S&P 500은 2.91%, 나스닥은 3.03% 내렸습니다."
     },
     {
-      "title": "한국 11월 소비자물가 2.7%, 석 달 연속 둔화",
-      "date": "2026-12-02",
-      "source": "파이낸셜뉴스 (국가데이터처 발표)",
-      "url": "https://www.fnnews.com/news/202612020823141175",
+      "title": "AI 데이터센터 자금난 우려·유가 급락 속 S&P 500 주간 3.2% 하락",
+      "date": "2026-12-11",
+      "source": "Eurasia Business News",
+      "url": "https://eurasiabusinessnews.com/2026/12/12/stock-market-at-close-december-11-2026-nasdaq-rebounds-1-1-but-wall-street-ends-a-rough-week/",
       "tag": "사실",
-      "summary": "신선식품이 7.4% 내려 5년여 만에 가장 크게 떨어졌지만 석유류는 11.1% 올랐습니다. 식료품·에너지 제외 근원물가는 2.9%로 0.1%p 높아졌습니다."
+      "summary": "엔스케일이 웨스트버지니아 데이터센터 공사를 멈췄고 엔비디아는 늦게 낸 분기보고서에서 신생 클라우드 업체 자금 조달 제약을 경고했습니다. WTI는 77달러대로 8월 이후 최저까지 떨어졌습니다."
     },
     {
-      "title": "원/달러 1,321원, 2년 2개월 만에 최저 종가",
-      "date": "2026-12-03",
-      "source": "이투데이",
-      "url": "https://etoday.co.kr/news/view/2656584",
+      "title": "코스피 5.36% 급락해 5,064…외국인 2.7조 원 순매도",
+      "date": "2026-12-11",
+      "source": "서울신문",
+      "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/11/20261211500209",
       "tag": "사실",
-      "summary": "11월 수출이 1,216억 달러로 늘면서 수출업체 달러 매도가 몰렸고 장중 1,318.5원까지 내려갔습니다. 같은 시기 달러인덱스는 105를 넘어 원화 강세가 달러 약세 때문만은 아니었습니다."
+      "summary": "장 초반 매도 사이드카가 발동됐고 외국인·기관 매도가 반도체에 집중됐습니다. 미국 긴축 경계와 AI 투자 지속성 우려, 연말 유동성 약화가 원인으로 꼽혔습니다."
     },
     {
-      "title": "국회, 예산부수 세법 처리…주가누르기 방지법 통과, 가상자산 과세 2년 유예",
-      "date": "2026-12-02",
-      "source": "세계일보",
-      "url": "https://www.segye.com/newsView/20261202521357",
+      "title": "한은 '강달러에도 원화 강세'…외국인 증권자금은 10개월째 유출",
+      "date": "2026-12-11",
+      "source": "헤럴드경제 (한국은행 국제금융·외환시장 동향 인용)",
+      "url": "https://biz.heraldcorp.com/article/10966399",
       "tag": "사실",
-      "summary": "상증세법 개정으로 2028년부터 PBR 0.8배 미만 상장사 최대주주 지분을 비상장 방식으로 평가하고, 가상자산 과세는 2029년으로 미뤄졌습니다. 이 보도에서 생산적금융 ISA 처리 여부는 확인되지 않았습니다."
+      "summary": "10월 말 이후 달러인덱스가 2.7% 올랐는데도 원/달러는 1.1% 내렸고, 한은은 수출업체 달러 매도와 경상흑자 확대를 이유로 들었습니다. 11월 외국인 주식자금은 약 149억 달러 빠져나갔습니다."
+    },
+    {
+      "title": "생산적금융 ISA, 2027년 1월 1일부터 과세특례 적용",
+      "date": "2026-12-10",
+      "source": "국제뉴스",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3778480",
+      "tag": "사실",
+      "summary": "12월 2일 국회를 통과한 세법에 따라 국내 자산 중심 계좌의 이자·배당이 비과세되며 총 납입한도는 2억 원, 의무 가입기간은 3년입니다. 편입 자산 범위는 시행령에서 정해지고 실제 판매 개시일은 금융사 준비에 달려 있습니다."
     }
   ],
   "holdings": {
-    "(MO)": [
+    "(BAC)": [
       {
-        "title": "알트리아, 임페리얼 인수 검토 확인…확정 제안 시한 12월 24일",
-        "date": "2026-11-29",
-        "source": "The Motley Fool",
-        "url": "https://fool.com/investing/2026/11/29/how-altria-s-big-potential-deal-could-work",
+        "title": "모이니핸 CEO, 4분기 IB 수수료 약 10% 감소 전망",
+        "date": "2026-12-09",
+        "source": "StockAnalysis",
+        "url": "https://stockanalysis.com/news/bank-of-america-q4-2026-investment-banking-fees-outlook/",
         "tag": "사실",
-        "summary": "전액 현금 방식을 검토 중이며 제3자가 임페리얼 일부 사업 인수를 논의하고 있지만 합의는 없습니다. 알트리아는 9월 말 현금 27억 달러, 부채 241억 달러로 자금 조달 방식이 관건으로 거론됩니다."
-      }
-    ],
-    "(AMZN)": [
-      {
-        "title": "AWS, re:Invent에서 문서·시트·슬라이드 도구 'Quick' 공개",
-        "date": "2026-11-30",
-        "source": "Tiger Brokers",
-        "url": "https://www.itiger.com/news/1103194776",
-        "tag": "사실",
-        "summary": "Quick Docs는 12월, Quick Sheets·Slides는 2027년 1월 미리보기로 내놓으며 좌석당 월 3~40달러에 조직당 월 250달러를 받습니다. 마이크로소프트 오피스와 정면 경쟁하는 제품으로 소개됐습니다."
-      }
-    ],
-    "(MSFT)": [
-      {
-        "title": "EU, 애저·AWS를 DMA 게이트키퍼로 지정할 전망 보도",
-        "date": "2026-12-01",
-        "source": "Blockonomi (Reuters 보도 인용)",
-        "url": "https://blockonomi.com/microsoft-shares-drop-as-aws-rivalry-and-eu-rules-put-azure-under-pressure/",
-        "tag": "사실",
-        "summary": "지정되면 데이터 이동성·상호운용성 의무가 강화되고 위반 시 매출의 최대 10% 과징금이 가능하지만, 집행위 최종 결정은 아직 없습니다. 아마존의 오피스 경쟁 제품 발표와 겹쳐 1일 주가가 장중 약 1.9% 내렸습니다."
+        "summary": "골드만삭스 금융 콘퍼런스에서 트레이딩 수익은 전년과 비슷하거나 소폭 증가, 자산관리 수수료는 약 10% 증가를 예상했습니다. 순이자이익은 올해 8%, 내년 8% 이상 증가 목표를 유지했으며 실적 확정치가 아닌 경영진 전망입니다."
       }
     ],
     "(ACHR)": [
       {
-        "title": "아처, 보잉 Wisk·Insitu·SkyGrid 인수 완료…보잉이 최대주주로",
-        "date": "2026-12-02",
+        "title": "아처, UAE 항공당국에서 eVTOL 첫 설계조직승인(DOA) 획득",
+        "date": "2026-12-10",
         "source": "Archer IR",
-        "url": "https://investors.archer.com/news/news-details/2026/Archer-Closes-Acquisition-of-Boeings-Wisk-Insitu-and-SkyGrid-Adding-Significant-Revenue-Generating-Operations-to-Its-Business/default.aspx",
+        "url": "https://investors.archer.com/news/news-details/2026/Archer-Receives-First-of-its-kind-Design-Organization-Approval-from-the-GCAA-the-UAEs-Aviation-Regulator",
         "tag": "사실",
-        "summary": "12월 1일 거래가 끝나 보잉은 대가로 아처 지분을 받았고, 회사는 Insitu가 연 2억 달러 이상 매출의 흑자 방산 사업이라고 설명했습니다. 보잉 에미레이트 부문은 UAE 승인 뒤 별도로 마무리됩니다."
-      },
+        "summary": "Midnight 기체 설계에 대한 승인으로, UAE 제한형식증명 절차의 두 조직 승인 중 하나입니다. 남은 생산조직승인과 아부다비 상업 운항 개시 일정은 공개되지 않았습니다."
+      }
+    ],
+    "SCHD": [
       {
-        "title": "아처, 통합 인력 약 20% 감축…연 1.5억~1.9억 달러 절감 목표",
-        "date": "2026-12-03",
-        "source": "SEC 8-K",
-        "url": "https://www.sec.gov/Archives/edgar/data/0001824502/000182450226000092/achr-20261203.htm",
+        "title": "SCHD 4분기 분배금 주당 0.2798달러 확정",
+        "date": "2026-12-08",
+        "source": "TopDividendETFs (Schwab 공지 인용)",
+        "url": "https://topdividendetfs.com/schd-q4-2026-record-dividend",
         "tag": "사실",
-        "summary": "인수 후 전체 인력의 약 20%를 줄이며 2,000만~3,000만 달러의 현금 비용을 2027년 1분기까지 반영할 예정입니다. 실제 비용과 절감액은 달라질 수 있다고 공시했습니다."
+        "summary": "전년 동기 대비 0.6%, 직전 분기 대비 5.0% 늘었고 배당락일은 12월 9일, 지급일은 12월 14일입니다. 2026년 연간 합계는 1.0557달러로 전년보다 0.8% 많습니다."
       }
     ],
     "TIGER 미국AI빅테크10": [
       {
-        "title": "엔비디아 4일 8% 하락, 오픈AI 매출 정체·10-Q 제출 지연 보도",
-        "date": "2026-12-04",
-        "source": "Morningstar (Dow Jones)",
-        "url": "https://www.morningstar.com/news/dow-jones/202612047932/tech-slides-on-openai-revenue-doubts-tech-roundup",
+        "title": "엔비디아, 신생 클라우드 업체 자금 조달 제약 경고…10일 5% 넘게 하락",
+        "date": "2026-12-10",
+        "source": "Eurasia Business News",
+        "url": "https://eurasiabusinessnews.com/2026/12/12/stock-market-at-close-december-11-2026-nasdaq-rebounds-1-1-but-wall-street-ends-a-rough-week/",
         "tag": "사실",
-        "summary": "오픈AI 성장 둔화 보도와 젠슨 황 CEO의 의회 증언, 엔비디아의 분기 보고서 제출 지연 보도가 겹치며 기술주가 일제히 밀렸습니다. 4일 S&P 500 기술 업종은 3.8% 내렸습니다."
+        "summary": "지연 제출한 분기보고서의 경고와 엔스케일 데이터센터 공사 중단이 겹쳐 AI 인프라 관련주가 크게 밀렸고, 네비우스·코어위브는 주간 15% 안팎 떨어졌습니다."
       }
     ]
   },
   "events": [
     {
-      "name": "12월 FOMC 결과 (점도표)",
-      "date": "12월 10일 오전 4시 (한국시간)"
+      "name": "미·중 정상회담 (G20, 미국 플로리다)",
+      "date": "12월 14~15일 (현지시간)"
     },
     {
-      "name": "미국 11월 소비자물가(CPI)",
-      "date": "12월 10일 오후 10시 30분 (한국시간, BLS)"
+      "name": "한국 11월 고용동향 (국가데이터처)",
+      "date": "12월 16일"
+    },
+    {
+      "name": "마이크론 회계 1분기 실적 / 일본은행 통화정책회의",
+      "date": "12월 17일 (현지시간) / 12월 17~18일"
+    },
+    {
+      "name": "한국 소비자물가지수 개편 결과 공개 (국가데이터처)",
+      "date": "12월 18일"
     },
     {
       "name": "미국 3분기 GDP 확정치·11월 개인소득·PCE",
@@ -190,8 +180,24 @@
       "date": "12월 25일 오전 2시 (한국시간, 영국 24일 오후 5시)"
     },
     {
-      "name": "미 301조 관세 제안 의견 제출 마감 / 미·중 무역 휴전 만료",
-      "date": "2027년 1월 5일 / 1월 10일"
+      "name": "미국 12월 고용보고서",
+      "date": "1월 8일 오후 10시 30분 (한국시간, BLS)"
+    },
+    {
+      "name": "미·중 무역 휴전 만료",
+      "date": "1월 10일"
+    },
+    {
+      "name": "미국 12월 소비자물가(CPI)",
+      "date": "1월 13일 오후 10시 30분 (한국시간, BLS)"
+    },
+    {
+      "name": "한국은행 금통위 통화정책방향 결정",
+      "date": "1월 14일"
+    },
+    {
+      "name": "FOMC (1월 26~27일) 결과",
+      "date": "1월 28일 오전 4시 (한국시간)"
     }
   ]
 }
